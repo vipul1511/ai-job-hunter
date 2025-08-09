@@ -1,0 +1,12 @@
+{
+  "name": "ai-job-hunter-monorepo",
+  "private": true,
+  "workspaces": [
+    "web",
+    "functions",
+    "mobile"
+  ],
+  "scripts": {
+    "bootstrap": "echo 'Install per-package deps manually' "
+  }
+}
